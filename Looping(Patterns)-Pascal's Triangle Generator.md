@@ -27,7 +27,7 @@ To write a Python program that generates **Pascal's Triangle** using numbers. Th
 ---
 
 ## 🧪 Program
-Name: S Kamalika
+Name: S Kamalika  
 Reg No: 26011027
 
 ```

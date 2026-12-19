@@ -16,7 +16,7 @@ To write a Python program that checks whether a given number is a **palindrome**
    - Else, print that it is not a palindrome.
 
 ## 🧾 Program
-Name: S Kamalika
+Name: S Kamalika  
 Reg No: 26011027
 
 ```
